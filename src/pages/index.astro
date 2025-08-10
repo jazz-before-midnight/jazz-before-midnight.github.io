@@ -1,0 +1,142 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Jazz Before Midnight - Professional Jazz Band | San Francisco Bay Area">
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Jazz Before Midnight</h1>
+      <p class="hero-subtitle">Elegant jazz for unforgettable events</p>
+      <a href="/book-us" class="cta-button">Book Us</a>
+    </div>
+  </section>
+
+  <section class="simple-cta">
+    <div class="container">
+      <p class="tagline">Professional jazz for every occasion</p>
+      <p class="location">Serving the San Francisco Bay Area</p>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .hero {
+    background: url('/group-photo.jpeg?v=2'), linear-gradient(135deg, #3c2d23 0%, #4a3529 100%);
+    background-size: contain, cover;
+    background-position: center top, center;
+    background-repeat: no-repeat, no-repeat;
+    color: white;
+    padding: 2rem 2rem 6rem 2rem;
+    text-align: center;
+    min-height: 80vh;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    position: relative;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(60, 45, 35, 0.1) 0%, rgba(60, 45, 35, 0.7) 100%);
+    z-index: 1;
+  }
+
+  .hero-content {
+    max-width: 800px;
+    position: relative;
+    z-index: 2;
+    background: rgba(44, 24, 16, 0.65);
+    backdrop-filter: blur(8px);
+    padding: 3rem 4rem;
+    border-radius: 60px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  }
+
+  .hero h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 3.8rem;
+    margin-bottom: 1rem;
+    color: #f7d794;
+    line-height: 1.1;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+  }
+
+  .hero-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.3rem;
+    margin-bottom: 2.5rem;
+    line-height: 1.4;
+    font-weight: 400;
+    opacity: 0.95;
+    color: #e6e6e6;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background: transparent;
+    color: #f7d794;
+    padding: 1rem 3rem;
+    text-decoration: none;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 500;
+    border: 2px solid #f7d794;
+    font-size: 1.1rem;
+    letter-spacing: 0.01em;
+    transition: all 0.3s ease;
+  }
+
+  .cta-button:hover {
+    background: #f7d794;
+    color: #2c1810;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(247, 215, 148, 0.3);
+  }
+
+
+  .simple-cta {
+    padding: 4rem 2rem;
+    background: #f8f8f8;
+    text-align: center;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .tagline {
+    font-size: 1.5rem;
+    color: #666;
+    margin-bottom: 1rem;
+    font-style: italic;
+  }
+
+  .location {
+    font-size: 1.2rem;
+    color: #f7d794;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 500;
+  }
+
+  @media (max-width: 768px) {
+    .hero-content {
+      padding: 2rem 2.5rem;
+      border-radius: 40px;
+    }
+    
+    .hero h1 {
+      font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+      font-size: 1.1rem;
+    }
+  }
+</style>
